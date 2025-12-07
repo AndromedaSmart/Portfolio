@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Андрея Сорокина - Проекты и разработки">
+    <title>Портфолио | Андрей Сорокин</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Андрей Сорокин</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Привет, я <span class="highlight">Андрей Сорокин</span></h1>
+                <p class="hero-subtitle">CEO & Разработчик проектов</p>
+                <p class="hero-description">Создаю инновационные решения для образования и спорта</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"><span>Мои проекты</span></a>
+                    <a href="#contact" class="btn btn-secondary">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            
+            <!-- MySportStudy Project -->
+            <div class="project-card featured">
+                <div class="project-header">
+                    <div class="project-badge">ITMO University</div>
+                    <h3 class="project-title">MySportStudy</h3>
+                </div>
+                
+                <div class="project-content">
+                    <div class="project-description">
+                        <h4>О проекте</h4>
+                        <p>Централизованный портал для управления студенческим спортом в ITMO University. Платформа решает проблемы отсутствия единого источника информации, некорректного выставления баллов и невозможности контролировать учёт успеваемости.</p>
+                    </div>
+
+                    <div class="project-features">
+                        <h4>Проблемы, которые решает проект:</h4>
+                        <ul>
+                            <li>Отсутствие централизованного единого портала</li>
+                            <li>Неполноценное донесение информации</li>
+                            <li>Нет единого источника</li>
+                            <li>Некорректное выставление баллов</li>
+                            <li>Невозможность контролировать правдивый учёт успеваемости</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-features">
+                        <h4>Ключевые особенности:</h4>
+                        <ul>
+                            <li>Рекомендации для студентов по выбору вида спорта</li>
+                            <li>Социальная сеть для спортсменов на платформе</li>
+                            <li>Получение контактов менеджеров секций</li>
+                            <li>Расписание тренировок</li>
+                            <li>Новости и мероприятия</li>
+                            <li>Сообщество спортсменов</li>
+                            <li>Обратная связь</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-sports">
+                        <h4>Поддерживаемые виды спорта:</h4>
+                        <div class="sports-grid">
+                            <span class="sport-badge">⚽ Футбол</span>
+                            <span class="sport-badge">🏀 Баскетбол</span>
+                            <span class="sport-badge">🏐 Волейбол</span>
+                            <span class="sport-badge">🏈 Американский футбол</span>
+                        </div>
+                    </div>
+
+                    <div class="project-team">
+                        <h4>Команда проекта:</h4>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <strong>Андрей Сорокин</strong>
+                                <span>CEO</span>
+                            </div>
+                            <div class="team-member">
+                                <strong>Анастасия Мищенко</strong>
+                                <span>Business Analyst</span>
+                            </div>
+                            <div class="team-member">
+                                <strong>Богдан Иванович</strong>
+                                <span>Project Manager</span>
+                            </div>
+                            <div class="team-member">
+                                <strong>Александр Задубровский</strong>
+                                <span>System Analyst</span>
+                            </div>
+                            <div class="team-member">
+                                <strong>Владимир Николаев</strong>
+                                <span>Product Manager</span>
+                            </div>
+                            <div class="team-member">
+                                <strong>Владимир Субботин</strong>
+                                <span>QA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-mvp">
+                        <h4>MVP Функционал:</h4>
+                        <div class="mvp-features">
+                            <div class="mvp-item">
+                                <div class="mvp-icon">📞</div>
+                                <div class="mvp-text">
+                                    <strong>Контакты менеджеров</strong>
+                                    <p>Быстрый доступ к контактам менеджеров секций</p>
+                                </div>
+                            </div>
+                            <div class="mvp-item">
+                                <div class="mvp-icon">📅</div>
+                                <div class="mvp-text">
+                                    <strong>Расписание секций</strong>
+                                    <p>Актуальное расписание тренировок</p>
+                                </div>
+                            </div>
+                            <div class="mvp-item">
+                                <div class="mvp-icon">📰</div>
+                                <div class="mvp-text">
+                                    <strong>Новости и мероприятия</strong>
+                                    <p>Актуальная информация о событиях</p>
+                                </div>
+                            </div>
+                            <div class="mvp-item">
+                                <div class="mvp-icon">👥</div>
+                                <div class="mvp-text">
+                                    <strong>Сообщество</strong>
+                                    <p>Общение и взаимодействие спортсменов</p>
+                                </div>
+                            </div>
+                            <div class="mvp-item">
+                                <div class="mvp-icon">💬</div>
+                                <div class="mvp-text">
+                                    <strong>Обратная связь</strong>
+                                    <p>Возможность оставить отзыв и предложения</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-tech">
+                        <h4>Технологии:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Telegram Bot</span>
+                            <span class="tech-tag">Web Platform</span>
+                            <span class="tech-tag">Mobile App</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:asorokin2002@gmail.com">asorokin2002@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h3>Telegram</h3>
+                            <a href="https://t.me/AndromedaSmart" target="_blank" rel="noopener noreferrer">@AndromedaSmart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Андрей Сорокин. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
